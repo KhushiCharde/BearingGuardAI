@@ -2,6 +2,8 @@
 
 An AI-powered industrial monitoring application designed to analyze bearing vibration data, identify abnormal behavior, and monitor machine health.
 
+#### Live Demo: https://bearingguardai.vercel.app/
+
 ## Overview
 
 BearingGuard AI helps identify potential bearing failures by analyzing vibration signals and extracting important features. It uses anomaly detection techniques and an AI-powered chat assistant to provide insights into bearing health.
