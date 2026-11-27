@@ -130,16 +130,4 @@ npm run dev
 - Advanced monitoring and visualization.
 - Automated maintenance alerts.
 
-## Acknowledgement
 
-The initial project implementation was based on the BearingGuardAI project by Medha-0805, with permission from the original author. This repository is maintained and further developed by KhushiCharde.
-
-Original project: https://github.com/Medha-0805/Bearingguardai_
-
-Further modifications and contributions will be documented as development progresses.
-
----
-
-**Developer:** Khushi Charde
-
-**GitHub:** https://github.com/KhushiCharde
